@@ -29,6 +29,17 @@ survives ad blockers, iOS restrictions and closed tabs.
 - **Event log dashboard** — `/tracking-log` shows every browser/server pair,
   the shared dedup key and both payloads
 
+## Screenshots
+
+**Event log — browser + server deduplicated pairs** (the proof screenshot):
+
+![Event log dashboard showing deduplicated browser and server event pairs](docs/screenshots/event-log.png)
+
+| Storefront | Product (ViewContent) | Checkout (InitiateCheckout) |
+|---|---|---|
+| ![Demo storefront](docs/screenshots/storefront.png) | ![Product page](docs/screenshots/product.png) | ![COD checkout](docs/screenshots/checkout.png) |
+
+
 ## How deduplication works
 
 ```
