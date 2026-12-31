@@ -109,7 +109,7 @@ META_CAPI_QUEUE=false                 # true = send via queue job
 php artisan test
 ```
 
-8 tests cover: identical browser/server `event_id`, hashing normalisation
+12 tests (unit + feature) cover: identical browser/server `event_id`, hashing normalisation
 (email case/space, BD phone formats), CAPI payload structure with a mocked
 Graph API, Purchase value/currency/content_ids, GA4 dataLayer structure,
 simulated mode making no network calls, and checkout surviving a Meta API
